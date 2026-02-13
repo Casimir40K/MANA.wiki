@@ -1,5 +1,3 @@
-# Solver Concepts
-
 MathLab solves a global nonlinear system:
 
    $ F(x) = 0 $
