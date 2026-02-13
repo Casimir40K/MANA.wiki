@@ -20,11 +20,11 @@ Combines multiple inlet streams into a single outlet stream.
 
 For each species j:
 
-   $ sum(ṅ_in,j) - ṅ_out,j = 0 $
+   $sum(ṅ_in,j) - ṅ_out,j = 0$
 
 Energy balance:
 
-   $ sum(ṅ_in * h_in) - ṅ_out * h_out = 0 $
+   $sum(ṅ_in * h_in) - ṅ_out * h_out = 0$
 
 ### Assumptions
 
@@ -42,7 +42,7 @@ Splits one inlet stream into two outlet streams.
 
 ### Variables
 
-- Split fractions $ (φ_j) $
+- Split fractions $(φ_j)$
 
 ### Equations
 
