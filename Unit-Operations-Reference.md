@@ -1,5 +1,3 @@
-# Unit Operations Reference
-
 Each unit operation is responsible for:
 
 1. Declaring required variables  
